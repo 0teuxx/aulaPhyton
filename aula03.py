@@ -1,3 +1,6 @@
+# Nessa aula foi retratado o uso de Listas, For , While 
+# Com testes e exercicios
+
 #teste de dias da semana
 diasSemana = ('segunda',' terca',' quarta','quinta','sexta')
 print(diasSemana)
